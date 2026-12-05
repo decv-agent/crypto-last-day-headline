@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const headline =
-  "Final Audit Finds Last Crypto Exchange's Reserves Were a Screenshot of Reserves";
+  "Crypto's Last Day: 'Not Your Keys, Not Your Coins' Man Locked Out of His Apartment, Hardware Wallet in Hand";
 
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters, not only white space.
 const chars = [...headline].length;
